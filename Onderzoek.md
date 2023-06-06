@@ -12,15 +12,15 @@ NCWA is een onderdeel van het .NET framework. Deze API is vooral bedoelt om bepa
 
 **•	Cloud platform integratie:** NCWA integreert met Cloud platformen zoals Microsoft Azure. Dit maakt het een passende tool om Cloud gebaseerde applicaties te bouwen. NCWA biedt ondersteuning voor Cloud services en makkelijke deployment opties. Dit zorgt voor flexibiliteit en schaalbaarheid binnen de Cloud.
 
-**•	C# als programeer taal:** NCWA hoort bij het .NET framework. Deze framework maakt gebruik van Visual Studio en in deze programma wordt gebruik gemaakt van C#.
+**•	C# als programeertaal:** NCWA hoort bij het .NET framework. Deze framework maakt gebruik van Visual Studio en in dit programma wordt gebruik gemaakt van C#.
 
 
 ## **1.3	Praktijkvoorbeeld .NET Core Web API**
- 
 
 
-In het figuur hieronder wordt op een basis level getoond hoe ASP.NET Core Web API te werk gaat. De gebruiker komt op de site en voert een actie uit (laten we in dit figuur de context: “gebruiker wil informatie van een bestelling die hij heeft gemaakt, verkrijgen” gebruiken). Om dit te doen logt de gebruiker eerst in en gaat dan naar zijn bestellingen. Wanneer de gebruiker op de bestelling klikt wordt er een “Request” doorgestuurd naar de API. De API leest de request dan en haalt de benodigde informatie uit de database. De API stuurt zijn “Response” dan naar de gebruiker in de vorm van een JSON-file. Dit is hoe de meeste API’s werken, maar het verschil tussen een API en een web API is dat de gebruiker misschien ergens is waar hij geen toegang heeft tot zijn computer. 
-De gebruiker kan hiermee namelijk zijn telefoon gebruiken en zijn bestelling informatie zo checken. NCWA zorgt dus ervoor dat de gebruiker op andere platformen zijn informatie kan inzien. Dit wordt ook gedaan via JSON-files aangezien de meeste devices, JSON-output kan lezen.
+
+In het figuur hieronder wordt op een basis level getoond hoe ASP.NET Core Web API te werk gaat. De gebruiker komt op de site en voert een actie uit (laten we in dit figuur de context: “gebruiker wil informatie van een bestelling die hij heeft gemaakt, verkrijgen” gebruiken). Om dit te doen logt de gebruiker eerst in en gaat dan naar zijn bestellingen. Wanneer de gebruiker op de bestelling klikt wordt er een “Request” doorgestuurd naar de API. De API leest de request en haalt de benodigde informatie uit de database. Vervolgens stuurt de API zijn “Response” naar de gebruiker in de vorm van een JSON-file. Dit is hoe de meeste API’s werken, maar het verschil tussen een API en een web API is dat de gebruiker misschien ergens is, waar hij geen toegang heeft tot zijn computer.
+De gebruiker kan hiermee namelijk zijn telefoon gebruiken en zijn bestelling informatie zo checken. NCWA zorgt dus ervoor dat de gebruiker op andere platformen zijn informatie kan inzien. Dit wordt ook gedaan via JSON-files aangezien de meeste devices de JSON-output kunnen lezen.
 
 <picture>
 <img alt="Praktijkvoorbeeld .NET Core Web API" src="https://miro.medium.com/v2/resize:fit:1100/format:webp/0*M3M4DqNUMEeMidy2.png" width=600>
